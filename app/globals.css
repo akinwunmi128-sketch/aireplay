@@ -1,0 +1,12 @@
+@import "tailwindcss";
+:root{--ink:#12085c;--blue:#4310e0;--line:#d9d2fa}
+body{background:radial-gradient(90% 60% at 100% 0,#5a19d6 0,transparent 70%),#0b0442;background-attachment:fixed;color:#fff;font-family:"Plus Jakarta Sans Variable",system-ui,sans-serif}
+h1,h2{font-weight:800;letter-spacing:-.03em;line-height:1.08}
+.script{font-family:"Caveat Variable",cursive;background:linear-gradient(90deg,#3ea6ff,#d77bff);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.1em;border-bottom:5px solid #ffc13b;border-radius:0 0 50% 50%/0 0 12px 12px}
+.btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;padding:.85rem 1.5rem;border-radius:99px;box-shadow:0 8px 24px #4310e055}
+.gold{background:#ffc53d;color:var(--ink)}
+.btn:disabled{opacity:.4}
+.panel{background:#f8f5ff;color:var(--ink);border-radius:1.75rem;padding:1.5rem;box-shadow:0 0 0 8px #a97bff55}
+textarea{background:#fff;border:2px solid var(--line)!important;border-radius:1rem!important}
+.blade{position:absolute;bottom:-30%;left:35%;width:55%;height:105%;border-radius:2.5rem;border:1px solid #ffffff66;transform-origin:bottom left;opacity:.85}
+:focus-visible{outline:3px solid #ffc53d;outline-offset:3px}
